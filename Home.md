@@ -10,4 +10,4 @@ The **time-shifter** utility shifts grids in time.
 
 The **normalizer** utility normalizes volumes from one set of grids to another, e.g. normalize hourly QPE grids to daily [PRISM](http://www.prism.oregonstate.edu/) grids.
 
-An example of batch scripting with the vortex API has been posted [here](https://github.com/HydrologicEngineeringCenter/Vortex/wiki/vortex-scripting-example).
+An example of batch scripting with the vortex API has been posted [here](https://github.com/HydrologicEngineeringCenter/Vortex/wiki/Vortex-scripting-example).
