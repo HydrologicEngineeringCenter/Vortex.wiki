@@ -10,7 +10,7 @@ In addition to the script files, two jars were used:
 
 For reference, the two script files were placed in a "scripts" folder within the vortex distribution root directory.
 
-The python script (met_data_import.py) imports a grib file to a dss by interacting with the Vortex API:
+The python script *met_data_import.py* imports a grib file to a dss by interacting with the Vortex API:
 ```python
 from mil.army.usace.hec.vortex.io import MetDataImport
 from mil.army.usace.hec.vortex import Options
@@ -43,7 +43,7 @@ myImport = MetDataImport.builder() \
 
 myImport.process()
 ```
-The batch script (met_data_import.bat) sets the environment and executes the script:
+The batch script *met_data_import.bat* sets the environment and executes the script:
 
 ```bat
 set "PATH=%CD%\..\bin\gdal-2-4-0\bin;%PATH%"
