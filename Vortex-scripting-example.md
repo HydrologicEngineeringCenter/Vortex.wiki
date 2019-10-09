@@ -52,4 +52,6 @@ set "CLASSPATH=%VORTEX_HOME%\lib\*"
 C:\jython2.7.1\bin\jython.exe -Djava.library.path=%VORTEX_HOME%\bin;%VORTEX_HOME%\bin\gdal met_data_import.py
 ```
 
+This example can be found on [github](https://github.com/HydrologicEngineeringCenter/Vortex/tree/master/examples/src/main/jython)
+
 That's all there is to it. Happy scripting!
