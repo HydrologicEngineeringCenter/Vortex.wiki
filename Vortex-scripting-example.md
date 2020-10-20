@@ -24,6 +24,7 @@ geo_options = Options.create()
 geo_options.add('pathToShp', clip_shp)
 geo_options.add('targetCellSize', '2000')
 geo_options.add('targetWkt', WktFactory.shg())
+geo_options.add('resamplingMethod', 'Bilinear')
 
 destination = 'C:/Temp/myPythonImport.dss'
 
@@ -43,13 +44,13 @@ myImport.process()
 The batch script *met_data_import.bat* sets the environment and executes the script:
 
 ```bat
-set "VORTEX_HOME=C:\Programs\vortex-0.8.7"
+set "VORTEX_HOME=C:\Programs\vortex-0.10.11"
 set "PATH=%VORTEX_HOME%\bin;%VORTEX_HOME%\bin\gdal;%PATH%"
 set "GDAL_DRIVER_PATH=%VORTEX_HOME%\bin\gdal\gdalplugins"
 set "GDAL_DATA=%VORTEX_HOME%\bin\gdal\gdal-data"
 set "PROJ_LIB=%VORTEX_HOME%\bin\gdal\projlib"
 set "CLASSPATH=%VORTEX_HOME%\lib\*"
-C:\jython2.7.1\bin\jython.exe -Djava.library.path=%VORTEX_HOME%\bin;%VORTEX_HOME%\bin\gdal met_data_import.py
+C:\jython2.7.1\bin\jython.exe -J-Xmx2g -Djava.library.path=%VORTEX_HOME%\bin;%VORTEX_HOME%\bin\gdal met_data_import.py
 ```
 
 This example can be found on [github](https://github.com/HydrologicEngineeringCenter/Vortex/tree/master/examples/src/main/jython).
