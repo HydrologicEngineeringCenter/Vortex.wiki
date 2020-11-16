@@ -19,8 +19,8 @@ from java.time import LocalDateTime
 from java.time import ZoneId
 from java.time import Duration
 
-source = "C:/Temp/qpe.dss"
-normals = "C:/Temp/prism.dss"
+source = 'C:/Temp/qpe.dss'
+normals = 'C:/Temp/prism.dss'
 
 sourceGrids = DataReader.getVariables(source)
 normalGrids = DataReader.getVariables(normals)
