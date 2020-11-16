@@ -8,7 +8,7 @@ In addition to the script files, two jars were used:
 1. A version of [vortex](https://github.com/HydrologicEngineeringCenter/Vortex/releases)
 2. A version of [jython](https://www.jython.org/download.html)
 
-The python script *met_data_import.py* imports a grib file to a dss by interacting with the Vortex API:
+The python script *normalize.py* imports a grib file to a dss by interacting with the Vortex API:
 ```python
 from mil.army.usace.hec.vortex.math import Normalizer
 from mil.army.usace.hec.vortex.io import DataReader
