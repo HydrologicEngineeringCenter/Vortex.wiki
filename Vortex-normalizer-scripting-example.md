@@ -12,7 +12,6 @@ The python script *normalize.py* imports a grib file to a dss by interacting wit
 ```python
 from mil.army.usace.hec.vortex.math import Normalizer
 from mil.army.usace.hec.vortex.io import DataReader
-from mil.army.usace.hec.vortex import Options
 
 from java.time import ZonedDateTime
 from java.time import LocalDateTime
@@ -31,8 +30,7 @@ interval = Duration.ofDays(1)
 
 destination = 'C:/Temp/normalized.dss'
 
-options = Options.create()
-options.add('partF', 'my normalized grids')
+options = {'partF': 'my normalized grids'}
 
 normalizer = Normalizer.builder() \
     .startTime(start) \
@@ -51,9 +49,8 @@ normalizer.normalize()
 The batch script *normalize.bat* sets the environment and executes the script:
 
 ```bat
-set "VORTEX_HOME=C:\Programs\vortex-0.10.11"
+set "VORTEX_HOME=C:\Programs\vortex-0.10.16"
 set "PATH=%VORTEX_HOME%\bin;%VORTEX_HOME%\bin\gdal;%PATH%"
-set "GDAL_DRIVER_PATH=%VORTEX_HOME%\bin\gdal\gdalplugins"
 set "GDAL_DATA=%VORTEX_HOME%\bin\gdal\gdal-data"
 set "PROJ_LIB=%VORTEX_HOME%\bin\gdal\projlib"
 set "CLASSPATH=%VORTEX_HOME%\lib\*"
