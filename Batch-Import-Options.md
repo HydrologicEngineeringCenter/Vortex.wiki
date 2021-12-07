@@ -1,3 +1,4 @@
+## Introduction
 The batch import functionality in Vortex includes optional geoprocessing and writing options. Using Java, the options are passed to the `BatchImporter` builder as a map. Using Jython, the options are passed to the `BatchImporter` builder as a dictionary. Both the key and value should be of type `String`.
 
 ## Geoprocessing Options
@@ -17,11 +18,11 @@ Note: For clipping, there are options to specify a shapefile, or envelope coordi
 Note: For reprojecting, there are options to specify a target WKT or EPSG code. These are intended to be mutually exclusive. If arguments for both are provided, the EPSG code will prevail.
 
 ## Write Options
-`partA` - The A-Part for DSS records.
-`partB` - The B-Part for DSS records.
-`partC` - The C-Part for DSS records.
-`partD` - The D-Part for DSS records.
-`partE` - The E-Part for DSS records.
-`partF` - The F-Part for DSS records.
-`units` - The units for DSS records.
-`dataType` - The DSS data type. Valid entries: `INST-VAL`, `PER-AVER`, `PER-CUM`, and `INST-CUM`.
+`partA` - The A-Part for DSS records. \
+`partB` - The B-Part for DSS records. \
+`partC` - The C-Part for DSS records. \
+`partD` - The D-Part for DSS records. \
+`partE` - The E-Part for DSS records. \
+`partF` - The F-Part for DSS records. \
+`units` - The units for DSS records. \
+`dataType` - The DSS data type. Valid entries: `INST-VAL`, `PER-AVER`, `PER-CUM`, and `INST-CUM`. \
