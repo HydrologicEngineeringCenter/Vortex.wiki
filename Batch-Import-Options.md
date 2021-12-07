@@ -25,4 +25,4 @@ Note: For reprojecting, there are options to specify a target WKT or EPSG code. 
 `partE` - The E-Part for DSS records. \
 `partF` - The F-Part for DSS records. \
 `units` - The units for DSS records. \
-`dataType` - The DSS data type. Valid entries: `INST-VAL`, `PER-AVER`, `PER-CUM`, and `INST-CUM`. \
+`dataType` - The DSS data type. Valid entries: `INST-VAL`, `PER-AVER`, `PER-CUM`, and `INST-CUM`.
