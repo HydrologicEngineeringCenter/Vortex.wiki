@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 The batch import functionality in Vortex includes optional geoprocessing and writing options. Using Java, the options are passed to the `BatchImporter` builder as a map. Using Jython, the options are passed to the `BatchImporter` builder as a dictionary. Both the key and value should be of type `String`.
 
 An example script that uses both geoprocessing and write options is shown below:
@@ -36,7 +36,7 @@ myImport = BatchImporter.builder() \
 myImport.process()
 ```
 
-## Geoprocessing Options
+# Geoprocessing Options
 `pathToShp`**\*** - Path to a valid shapefile. The shapefile extent will be used to clip the grids on import. \
 `minX`**\*** - The minimum X coordinate for a clipping envelope. \
 `maxX`**\*** - The maximum X coordinate for a clipping envelope. \
@@ -52,7 +52,7 @@ myImport.process()
 
 **\*\*** For reprojecting, there are options to specify a target WKT or EPSG code. These are intended to be mutually exclusive. If arguments for both are provided, the EPSG code will prevail.
 
-## Write Options
+# Write Options
 `partA` - The A-Part for the DSS record. \
 `partB` - The B-Part for the DSS record. \
 `partC` - The C-Part for the DSS record. \
