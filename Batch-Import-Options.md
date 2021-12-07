@@ -10,8 +10,8 @@ The batch import functionality in Vortex includes optional geoprocessing and wri
 `envWkt` - The well-known-text projection representation for a clipping envelope. \
 `resamplingMethod` - The resampling method. Options include `near` for nearest neighbor, `bilinear` for bilinear, and `average` for weighted average. If no method is provided, `near` will be used. `bilinear` is a good option for the continuous data commonly encountered in hydrology. \
 `targetWkt` - The target well-known-text projection representation that the imported data will be projected into. \
-`targetEpsg` - The target EPSG code that the imported data will be projected into. For the Standard Hydrologic Grid (SHG), use `5070`. UTM North projections start with "326" and are followed by the zone number. UTM South projections start with "327" and are followed by the zone number. \
-`targetCellSize` - The target cell size that the imported grids will be resampled into.
+`targetEpsg` - The target EPSG code that the imported data will be projected into. For the Standard Hydrologic Grid (SHG), use `5070`. UTM North projections start with "326" and are followed by the zone number. For example the EPSG code for UTM zone 33 North is 32633. UTM South projections start with "327" and are followed by the zone number. For example the EPSG code for UTM zone 56 South is 32756. \
+`targetCellSize` - The target cell size that the imported grids will be resampled into. The units of the cell size will correspond with the horizontal units of the target coordinate system. For example, if the target coordinate system is SHG with horizontal units of meters, and "2000" is specified for the target cell size, the resolution of the imported grid will be 2000 meters.
 
 Note: For clipping, there are options to specify a shapefile, or envelope coordinates. These are intended to be mutually exclusive. If arguments for both are provided, the shapefile will prevail.
 
