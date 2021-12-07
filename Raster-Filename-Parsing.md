@@ -1,6 +1,6 @@
 Scientific data is commonly serialized and exchanged in common raster data formats such as GeoTIFF and ASC. While these file types are ubiquitous and relatively easy to explore, they lack the self-describing quality of other scientific data formats such as NetCDF and HDF. As such, meta data such as variable type, units, and dates are often added to the filename, following no particular convention, as a way to describe the contents of the file. 
 
-It is a challenge for a tool like Vortex to reasonably handle all of the possibilities when tasked with parsing unconventional file names. There are a few common data sources that use non-self-describing raster formats for which specialized file name parsing logic has been added to Vortex. These sources include:
+It is a challenge for a tool like Vortex to reasonably handle all of the possibilities when tasked with parsing unconventional file names. There are a few common data sources that use non-self-describing raster formats, for which specialized file name parsing logic has been added to Vortex. These sources include:
 * PRISM (ASC and BIL files)
 * ATLAS 14 (ASC files)
 * SNODAS (DAT files)
