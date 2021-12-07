@@ -13,3 +13,15 @@ The batch import functionality in Vortex includes optional geoprocessing and wri
 `targetCellSize` - The target cell size that the imported grids will be resampled into.
 
 Note: For clipping, there are options to specify a shapefile, or envelope coordinates. These are intended to be mutually exclusive. If arguments for both are provided, the shapefile will prevail.
+
+Note: For reprojecting, there are options to specify a target WKT or EPSG code. These are intended to be mutually exclusive. If arguments for both are provided, the EPSG code will prevail.
+
+## Write Options
+`partA` - The A-Part for DSS records.
+`partB` - The B-Part for DSS records.
+`partC` - The C-Part for DSS records.
+`partD` - The D-Part for DSS records.
+`partE` - The E-Part for DSS records.
+`partF` - The F-Part for DSS records.
+`units` - The units for DSS records.
+`dataType` - The DSS data type. Valid entries: `INST-VAL`, `PER-AVER`, `PER-CUM`, and `INST-CUM`.
