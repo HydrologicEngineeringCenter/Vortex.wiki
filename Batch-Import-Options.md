@@ -59,5 +59,5 @@ myImport.process()
 `partD` - The D-Part for the DSS record. \
 `partE` - The E-Part for the DSS record. \
 `partF` - The F-Part for the DSS record. \
-`units` - The units for the DSS record. \
+`units` - The units for the DSS record. For example "IN" for inches. \
 `dataType` - The DSS data type. Valid entries: `INST-VAL`, `PER-AVER`, `PER-CUM`, and `INST-CUM`.
