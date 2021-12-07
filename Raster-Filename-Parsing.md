@@ -7,7 +7,7 @@ It is a challenge for a tool like Vortex to reasonably handle all of the possibi
 
 If there are other common data sources that you believe would provide benefit to the hydrologic modeling community given specialized parsing logic, feel free to suggest them.
 
-For importing uncommon or unconventional data sources, you may consider using HEC-DSS' C, Java, Jython, or Python APIs directly. Alternatively you can use Vortex, keeping a few things in mind:
+For importing uncommon or unconventional data sources, you may consider using the HEC-DSS C, Java, Jython, or Python APIs directly. Alternatively you can use Vortex, keeping a few things in mind:
 
 1. Vortex will attempt to parse dates in the filename. The dates must use the ISO 8601 standard with minimal variation. If two compliant dates are provided, the first will be applied to the DSS pathname D-Part and the second will be applied to the DSS pathname E-Part. If one compliant date is provided the date will apply to both the DSS pathname D-Part and E-Part. \
 \
