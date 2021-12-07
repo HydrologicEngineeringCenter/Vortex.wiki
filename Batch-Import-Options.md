@@ -1,6 +1,41 @@
 ## Introduction
 The batch import functionality in Vortex includes optional geoprocessing and writing options. Using Java, the options are passed to the `BatchImporter` builder as a map. Using Jython, the options are passed to the `BatchImporter` builder as a dictionary. Both the key and value should be of type `String`.
 
+An example script that uses both geoprocessing and write options is shown below:
+```python
+from mil.army.usace.hec.vortex.io import BatchImporter
+from mil.army.usace.hec.vortex.geo import WktFactory
+
+from glob import glob
+
+in_files = glob(r'C:/Temp/Test_Data/*.tif')
+
+destination = 'C:/Temp/import.dss'
+
+geo_options = {
+    'targetCellSize': '2000',
+    'targetEpsg': '32633'
+}
+
+write_options = {
+    'partA': 'UTM33N',
+    'partB': 'Sachsen_Kemnitz',
+    'partC': 'PRECIPITATION',
+    'partF': 'RADOLAN',
+    'dataType': 'PER-CUM',
+    'units': 'MM'
+}
+
+myImport = BatchImporter.builder() \
+    .inFiles(in_files) \
+    .destination(destination) \
+    .geoOptions(geo_options) \
+    .writeOptions(write_options) \
+    .build()
+
+myImport.process()
+```
+
 ## Geoprocessing Options
 `pathToShp` - Path to a valid shapefile. The shapefile extent will be used to clip the grids on import. \
 `minX` - The minimum X coordinate for a clipping envelope. \
