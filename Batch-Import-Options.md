@@ -37,20 +37,20 @@ myImport.process()
 ```
 
 ## Geoprocessing Options
-`pathToShp`***** - Path to a valid shapefile. The shapefile extent will be used to clip the grids on import. \
-`minX`***** - The minimum X coordinate for a clipping envelope. \
-`maxX`***** - The maximum X coordinate for a clipping envelope. \
-`minY`***** - The minimum Y coordinate for a clipping envelope. \
-`maxY`***** - The maximum Y coordinate for a clipping envelope. \
-`envWkt`***** - The well-known-text projection representation for a clipping envelope. \
+`pathToShp`**\*** - Path to a valid shapefile. The shapefile extent will be used to clip the grids on import. \
+`minX`**\*** - The minimum X coordinate for a clipping envelope. \
+`maxX`**\*** - The maximum X coordinate for a clipping envelope. \
+`minY`**\*** - The minimum Y coordinate for a clipping envelope. \
+`maxY`**\*** - The maximum Y coordinate for a clipping envelope. \
+`envWkt`**\*** - The well-known-text projection representation for a clipping envelope. \
 `resamplingMethod` - The resampling method. Options include `near` for nearest neighbor, `bilinear` for bilinear, and `average` for weighted average. If no method is provided, `near` will be used. `bilinear` is a good option for the continuous data commonly encountered in hydrology. \
-`targetWkt`****** - The target well-known-text projection representation that the imported data will be projected into. \
-`targetEpsg`****** - The target EPSG code that the imported data will be projected into. For the Standard Hydrologic Grid (SHG), use `5070`. UTM North projections start with "326" and are followed by the zone number. For example the EPSG code for UTM zone 33 North is 32633. UTM South projections start with "327" and are followed by the zone number. For example the EPSG code for UTM zone 56 South is 32756. \
+`targetWkt`**\*\*** - The target well-known-text projection representation that the imported data will be projected into. \
+`targetEpsg`**\*\*** - The target EPSG code that the imported data will be projected into. For the Standard Hydrologic Grid (SHG), use `5070`. UTM North projections start with "326" and are followed by the zone number. For example the EPSG code for UTM zone 33 North is 32633. UTM South projections start with "327" and are followed by the zone number. For example the EPSG code for UTM zone 56 South is 32756. \
 `targetCellSize` - The target cell size that the imported grids will be resampled into. The units of the cell size will correspond with the horizontal units of the target coordinate system. For example, if the target coordinate system is SHG with horizontal units of meters, and "2000" is specified for the target cell size, the resolution of the imported grid will be 2000 meters.
 
-*****For clipping, there are options to specify a shapefile, or envelope coordinates. These are intended to be mutually exclusive. If arguments for both are provided, the shapefile will prevail.
+**\*** For clipping, there are options to specify a shapefile, or envelope coordinates. These are intended to be mutually exclusive. If arguments for both are provided, the shapefile will prevail.
 
-******For reprojecting, there are options to specify a target WKT or EPSG code. These are intended to be mutually exclusive. If arguments for both are provided, the EPSG code will prevail.
+**\*\*** For reprojecting, there are options to specify a target WKT or EPSG code. These are intended to be mutually exclusive. If arguments for both are provided, the EPSG code will prevail.
 
 ## Write Options
 `partA` - The A-Part for the DSS record. \
