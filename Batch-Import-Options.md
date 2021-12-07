@@ -1,0 +1,15 @@
+The batch import functionality in Vortex includes optional geoprocessing and writing options. Using Java, the options are passed to the `BatchImporter` builder as a map. Using Jython, the options are passed to the `BatchImporter` builder as a dictionary. Both the key and value should be of type `String`.
+
+## Geoprocessing Options
+`pathToShp` - Path to a valid shapefile. The shapefile extent will be used to clip the grids on import. \
+`minX` - The minimum X coordinate for a clipping envelope. \
+`maxX` - The maximum X coordinate for a clipping envelope. \
+`minY` - The minimum Y coordinate for a clipping envelope. \
+`maxY` - The maximum Y coordinate for a clipping envelope. \
+`envWkt` - The well-known-text projection representation for a clipping envelope. \
+`resamplingMethod` - The resampling method. Options include `near` for nearest neighbor, `bilinear` for bilinear, and `average` for weighted average. If no method is provided, `near` will be used. `bilinear` is a good option for the continuous data commonly encountered in hydrology. \
+`targetWkt` - The target well-known-text projection representation that the imported data will be projected into. \
+`targetEpsg` - The target EPSG code that the imported data will be projected into. For the Standard Hydrologic Grid (SHG), use `5070`. UTM North projections start with "326" and are followed by the zone number. UTM South projections start with "327" and are followed by the zone number. \
+`targetCellSize` - The target cell size that the imported grids will be resampled into.
+
+Note: For clipping, there are options to specify a shapefile, or envelope coordinates. These are intended to be mutually exclusive. If arguments for both are provided, the shapefile will prevail.
