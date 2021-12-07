@@ -18,11 +18,11 @@ Note: For clipping, there are options to specify a shapefile, or envelope coordi
 Note: For reprojecting, there are options to specify a target WKT or EPSG code. These are intended to be mutually exclusive. If arguments for both are provided, the EPSG code will prevail.
 
 ## Write Options
-`partA` - The A-Part for DSS records. \
-`partB` - The B-Part for DSS records. \
-`partC` - The C-Part for DSS records. \
-`partD` - The D-Part for DSS records. \
-`partE` - The E-Part for DSS records. \
-`partF` - The F-Part for DSS records. \
-`units` - The units for DSS records. \
+`partA` - The A-Part for the DSS record. \
+`partB` - The B-Part for the DSS record. \
+`partC` - The C-Part for the DSS record. \
+`partD` - The D-Part for the DSS record. \
+`partE` - The E-Part for the DSS record. \
+`partF` - The F-Part for the DSS record. \
+`units` - The units for the DSS record. \
 `dataType` - The DSS data type. Valid entries: `INST-VAL`, `PER-AVER`, `PER-CUM`, and `INST-CUM`.
