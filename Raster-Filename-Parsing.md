@@ -21,6 +21,6 @@ and the DSS **E-Part** will be **07DEC2021:1200**. \
 \
 The only variations from the ISO 8601 standard is that the separator between year and month, and month and day, can optionally be an underscore rather than a hyphen and the separator between date and time can optionally be an underscore or hyphen, rather than "T".
 
-2. Vortex does not parse the filename for variable type. You can specify the C-Part as a DSS write option using the `partC` argument. For more, see [Batch Import Options](https://github.com/HydrologicEngineeringCenter/Vortex/wiki/Batch-Import-Options).
+2. Vortex will attempt to parse the filename for variable type. You can also specify the C-Part as a DSS write option using the `partC` argument. For more, see [Batch Import Options](https://github.com/HydrologicEngineeringCenter/Vortex/wiki/Batch-Import-Options).
 
 3. Vortex does not parse the filename for units. You can specify the units as a DSS write option using the `units` argument. For more, see [Batch Import Options](https://github.com/HydrologicEngineeringCenter/Vortex/wiki/Batch-Import-Options).
