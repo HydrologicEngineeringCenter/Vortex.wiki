@@ -8,7 +8,7 @@ In addition to the script files, two jars were used:
 1. A version of [vortex](https://github.com/HydrologicEngineeringCenter/Vortex/releases)
 2. A version of [jython](https://www.jython.org/download.html)
 
-The jython script *my_batch_calculation.py* multiplies all records in a DSS file by a constant using the Vortex Java API. The `multiplyValue` option is used in this example. With the `BatchCalculator` you can optionally add, subtract, multiply or divide by a constant with the `addValue`, `subtractValue`, `multiplyValue`, or `divideValue` options. You can only use one of these options at a time in a batch calculation.
+The jython script *my_batch_calculation.py* multiplies all records in a DSS file by a constant using the Vortex Java API. The `multiplyValue` option is used in this example. With the `BatchCalculator` you can optionally add, subtract, multiply or divide by a constant with the `addValue`, `subtractValue`, `multiplyValue`, or `divideValue` builder methods. You can only use one of these methods at a time in a batch calculation.
 ```python
 from mil.army.usace.hec.vortex.math import BatchCalculator
 
