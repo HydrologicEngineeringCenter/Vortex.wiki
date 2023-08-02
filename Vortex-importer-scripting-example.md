@@ -43,12 +43,12 @@ myImport.process()
 The batch script *met_data_import.bat* sets the environment and executes the script:
 
 ```bat
-set "VORTEX_HOME=C:\Programs\vortex-0.10.16"
+set "VORTEX_HOME=C:\Programs\vortex-0.11.2"
 set "PATH=%VORTEX_HOME%\bin;%VORTEX_HOME%\bin\gdal;%PATH%"
-set "PROJ_LIB=%VORTEX_HOME%\bin\gdal\projlib"
 set "GDAL_DATA=%VORTEX_HOME%\bin\gdal\gdal-data"
-set "CLASSPATH=%VORTEX_HOME%\lib\*"
-C:\Programs\jython2.7.2\bin\jython.exe -J-Xmx2g -Djava.library.path=%VORTEX_HOME%\bin;%VORTEX_HOME%\bin\gdal met_data_import.py
+set "PROJ_LIB=%VORTEX_HOME%\bin\gdal\projlib"
+set "CLASSPATH=C:\Programs\jython-standalone-2.7.2.jar;%VORTEX_HOME%\lib\*"
+%VORTEX_HOME%\jre\bin\java.exe -Xmx2g -Djava.library.path=%VORTEX_HOME%\bin;%VORTEX_HOME%\bin\gdal org.python.util.jython met_data_import.py
 ```
 
 This example can be found on [github](https://github.com/HydrologicEngineeringCenter/Vortex/tree/master/examples/src/main/jython).
