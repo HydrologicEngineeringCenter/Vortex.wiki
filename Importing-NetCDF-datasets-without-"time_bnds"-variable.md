@@ -6,7 +6,7 @@ If you attempt to import a NetCDF file WITHOUT the `time_bnds` variable you will
 
 If the NetCDF file doesn't include a [time_bnds](https://cfconventions.org/cf-conventions/cf-conventions.html#bounds-one-d) variable, which defines the interval over which the data applies, Vortex doesn't make any guesses about what that might be. For this case data processing happens in two steps:
 1) Use the **importer** utility to import the data to HEC-DSS and 
-2) Use the **time-shifter** utility to shift the start time or end time of the HEC-DSS grids by some amount, e.g. shift the start time by -1 hours.
+2) Use the **time-shifter** utility to shift the start time and/or end time of the HEC-DSS grids by some amount, e.g. shift the start time by -1 hours.
 
 **To recap, you must use two utilities for this import: the importer and the time-shifter!** 
 
