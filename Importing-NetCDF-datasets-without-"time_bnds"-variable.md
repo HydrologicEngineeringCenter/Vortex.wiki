@@ -10,4 +10,4 @@ If the NetCDF file doesn't include a [time_bnds](https://cfconventions.org/cf-co
 
 **To recap, you must use two utilities for this import: the importer and the time-shifter!** 
 
-For cases where non-CF compliant NetCDF files have been published we recommend contacting the originator of the data and ask them to include a `time_bnds` variable to be more explicit about the data interval.
+For cases where non-CF compliant NetCDF files have been published we recommend contacting the author of the data and ask them to include a `time_bnds` variable to be more explicit about the data interval.
