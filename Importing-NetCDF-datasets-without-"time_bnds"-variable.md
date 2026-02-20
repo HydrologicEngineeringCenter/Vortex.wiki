@@ -8,4 +8,4 @@ If the NetCDF file doesn't include a `time_bnds` variable, which defines the int
 1) Use the importer to import the data to HEC-DSS and 
 2) Use the time-shifter to shift the start time or end time of the HEC-DSS grids by some amount, e.g. shift the start time by -1 hours. 
 
-For cases where non-CF compliant NetCDF files have been published we recommend contacting the originator of the data and ask them to include a time_bnds variable to be more explicit about the data interval.
+For cases where non-CF compliant NetCDF files have been published we recommend contacting the originator of the data and ask them to include a `time_bnds` variable to be more explicit about the data interval.
