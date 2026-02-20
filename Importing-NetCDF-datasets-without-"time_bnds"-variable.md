@@ -8,6 +8,6 @@ If the NetCDF file doesn't include a [time_bnds](https://cfconventions.org/cf-co
 1) Use the **importer** utility to import the data to HEC-DSS and 
 2) Use the **time-shifter** utility to shift the start time or end time of the HEC-DSS grids by some amount, e.g. shift the start time by -1 hours.
 
-**To recap, you must use two utilities for this import, the importer and the time-shifter!** 
+**To recap, you must use two utilities for this import: the importer and the time-shifter!** 
 
 For cases where non-CF compliant NetCDF files have been published we recommend contacting the originator of the data and ask them to include a `time_bnds` variable to be more explicit about the data interval.
