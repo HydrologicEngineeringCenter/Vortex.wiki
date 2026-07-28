@@ -4,6 +4,8 @@ Vortex is a collection of data processing utilities targeted for Hydrologic Engi
 
 Each utility is available as a wizard in the Vortex user interface, and everything the wizards do can also be driven from a script — see the [Jython Scripting Guide](Jython-Scripting-Guide).
 
+To get started, download a release and unpack it: see [Installation](Installation).
+
 # The utilities
 
 ## Getting data in and out
@@ -35,6 +37,8 @@ The **gap-filler** utility fills gaps in a set of grids, by linear interpolation
 The **time-shifter** utility shifts grids in time.
 
 # Reference
+
+[Installation](Installation) — downloading and unpacking a release on Windows, Linux and macOS, for v0.15.0 and later and for earlier releases.
 
 [Jython Scripting Guide](Jython-Scripting-Guide) — setting up the environment and worked examples for the operations above, on Windows, Linux and macOS.
 
