@@ -222,16 +222,16 @@ for dss_file in d_files:
 
 # Setting up the environment
 
-The python is the same for every version of Vortex. The launcher is not: the layout of the distribution changed in v0.15.0, so use the one that matches your install. Substitute the name of your script for `<script>.py`, and run it from the directory the script is in.
+The python is the same for every version of Vortex. The launcher is not: the layout of the distribution changed in v1.0.0, so use the one that matches your install. Substitute the name of your script for `<script>.py`, and run it from the directory the script is in.
 
 On Linux and macOS, make the launcher executable before running it — `chmod +x RunScript.sh`, then `./RunScript.sh`. On Windows, double-click *RunScript.bat* or run it from a command prompt.
 
-## v0.15.0 and later — Windows
+## v1.0.0 and later — Windows
 
 *RunScript.bat*
 
 ```bat
-set "VORTEX_HOME=C:\Programs\vortex-0.15.0"
+set "VORTEX_HOME=C:\Programs\vortex-1.0.0"
 set "PATH=%VORTEX_HOME%\app;%VORTEX_HOME%\app\gdal;%VORTEX_HOME%\app\netcdf;%PATH%"
 set "CLASSPATH=%VORTEX_HOME%\app\*"
 C:\Programs\jython2.7.2\bin\jython.exe -J-Xmx2g ^
@@ -241,13 +241,13 @@ C:\Programs\jython2.7.2\bin\jython.exe -J-Xmx2g ^
   <script>.py
 ```
 
-## v0.15.0 and later — Linux
+## v1.0.0 and later — Linux
 
 *RunScript.sh*
 
 ```sh
 #!/bin/sh
-export APPDIR=/opt/vortex-0.15.0/lib/app
+export APPDIR=/opt/vortex-1.0.0/lib/app
 export CLASSPATH="$APPDIR/*"
 /opt/jython2.7.2/bin/jython -J-Xmx2g \
   -Djava.library.path="$APPDIR:$APPDIR/gdal:/usr/lib/jni" \
@@ -256,13 +256,13 @@ export CLASSPATH="$APPDIR/*"
   <script>.py
 ```
 
-## v0.15.0 and later — macOS
+## v1.0.0 and later — macOS
 
 *RunScript.sh*
 
 ```sh
 #!/bin/sh
-export APPDIR=/Applications/vortex-0.15.0/vortex-ui.app/Contents/app
+export APPDIR=/Applications/vortex-ui.app/Contents/app
 export CLASSPATH="$APPDIR/*"
 /opt/jython2.7.2/bin/jython -J-Xmx2g \
   -Djava.library.path="$APPDIR:$APPDIR/gdal" \
@@ -279,9 +279,11 @@ Only Windows needs `PATH` set. Its DLLs resolve through the OS search path, so `
 
 `$APPDIR` is where jpackage puts the jars and natives, and its location depends on the platform: `app` under the install directory on Windows, `lib/app` on Linux, and `Contents/app` inside the `.app` bundle on macOS. If a path above does not match your install, find it with `ls "$APPDIR"` — you are in the right place when you can see `gdal` and a few dozen jars.
 
+The macOS path carries no version, because the disk image installs the bundle as `vortex-ui.app`. If you keep more than one release by renaming bundles, point `APPDIR` at the one you mean; if you run the application from somewhere other than Applications, substitute that location.
+
 v0.14.1 was the last release with the old layout: the jars in `lib`, the natives in `bin`, and `GDAL_DATA` and `PROJ_LIB` as environment variables rather than system properties.
 
-## Before v0.15.0 — Windows
+## Before v1.0.0 — Windows
 
 *RunScript.bat*
 
@@ -296,7 +298,7 @@ C:\Programs\jython2.7.2\bin\jython.exe -J-Xmx2g ^
   <script>.py
 ```
 
-## Before v0.15.0 — Linux
+## Before v1.0.0 — Linux
 
 *RunScript.sh*
 
@@ -311,7 +313,7 @@ export CLASSPATH="$VORTEX_HOME/lib/*"
   <script>.py
 ```
 
-## Before v0.15.0 — macOS
+## Before v1.0.0 — macOS
 
 *RunScript.sh*
 
@@ -330,11 +332,11 @@ export CLASSPATH="$VORTEX_HOME/lib/*"
 
 Raise `-J-Xmx` if you are working through a large set of files; the two examples above that loop over a directory use `-J-Xmx10g`. On Windows, adding `cmd /k` on a line of its own keeps the window open afterwards, which is useful while you are still getting a script to run.
 
-# What changed in v0.15.0
+# What changed in v1.0.0
 
 The wizards are now built with `jpackage`, which changed how a release is laid out:
 
-| Before | From v0.15.0 |
+| Before | From v1.0.0 |
 | --- | --- |
 | `lib\` — the jars | `app\` — the jars |
 | `bin\` — javaHeclib | `app\` — javaHeclib |
