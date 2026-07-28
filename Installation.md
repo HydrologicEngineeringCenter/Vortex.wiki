@@ -1,16 +1,16 @@
-Vortex is distributed as an archive that you unpack and run. There is no installer, nothing is written to the registry, and no separate Java installation is required — the wizards carry their own runtime.
+Vortex needs no installer. Nothing is written to the registry, nothing needs elevation, and no separate Java installation is required — the wizards carry their own runtime.
 
-Releases are on the [releases page](https://github.com/HydrologicEngineeringCenter/Vortex/releases). Pick the archive for your platform:
+Releases are on the [releases page](https://github.com/HydrologicEngineeringCenter/Vortex/releases). Pick the download for your platform:
 
-| Platform | Archive |
+| Platform | Download |
 | --- | --- |
 | Windows | `vortex-<version>-win-x64.zip` |
 | Linux | `vortex-<version>-linux-x64.tar.gz` |
-| macOS | `vortex-<version>-macOS-x64.zip` |
+| macOS | `vortex-<version>-macOS-x64.dmg` |
 
-The layout inside changed in v0.15.0, so where you find the programs depends on which release you have.
+The layout inside changed in v1.0.0, so where you find the programs depends on which release you have.
 
-# v0.15.0 and later
+# v1.0.0 and later
 
 The wizards are built with `jpackage`, and each one is a launcher beside the files it needs.
 
@@ -49,16 +49,21 @@ vortex-<version>\
 
 ## macOS
 
-1. Download `vortex-<version>-macOS-x64.zip`.
-2. Unzip it.
-3. Open the `vortex-<version>` folder.
-4. Open `vortex-ui.app`, and pick the wizard you want.
+1. Download `vortex-<version>-macOS-x64.dmg`.
+2. Double-click it to mount the disk image.
+3. Drag **Vortex UI** into your Applications folder.
+4. Eject the disk image.
+5. Open **Vortex UI** from Applications, and pick the wizard you want.
 
-Unlike Windows and Linux, macOS gets a single application rather than one launcher per wizard. `vortex-ui.app` opens a picker for all of them. The individual launchers do exist, inside the bundle at `vortex-ui.app/Contents/MacOS`, if you want to start one directly from a terminal.
+Two things differ from the other platforms.
 
-macOS may refuse to open the application the first time, because the build is not notarized. Right-click it and choose **Open**, then confirm, which records an exception for that copy.
+macOS gets a single application rather than one launcher per wizard. `vortex-ui.app` opens a picker for all of them. The individual launchers do exist inside the bundle, at `vortex-ui.app/Contents/MacOS`, if you would rather start one directly from a terminal.
 
-# Before v0.15.0
+The application installs as `vortex-ui.app` with no version in its name, so a second release replaces the first rather than sitting beside it. To keep more than one version, rename the existing bundle before dragging in the new one.
+
+macOS may refuse to open the application the first time, because the build is not notarized. Right-click it and choose **Open**, then confirm, which records an exception for that copy. Opening it by double-click without doing that first can report the application as damaged, which is the same refusal worded unhelpfully.
+
+# Before v1.0.0
 
 Releases up to and including v0.14.1 put the programs in a `bin` directory beside a `lib` directory of jars and a bundled `jre`.
 
@@ -81,4 +86,4 @@ If a script will not run, it may have lost its executable bit in transit. `chmod
 
 None of the above is needed to script against the Vortex API, but the environment differs by release and platform. See the [Jython Scripting Guide](Jython-Scripting-Guide).
 
-From v0.15.0 the bundled runtime has no `java` launcher, so scripting requires a Java 17 or later installation of your own. Earlier releases shipped a full JRE that could be used instead.
+From v1.0.0 the bundled runtime has no `java` launcher, so scripting requires a Java 17 or later installation of your own. Earlier releases shipped a full JRE that could be used instead.
