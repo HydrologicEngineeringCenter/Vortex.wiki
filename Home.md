@@ -38,7 +38,7 @@ The **time-shifter** utility shifts grids in time.
 
 # Reference
 
-[Installation](Installation) — downloading and unpacking a release on Windows, Linux and macOS, for v0.15.0 and later and for earlier releases.
+[Installation](Installation) — downloading and installing a release on Windows, Linux and macOS, for v1.0.0 and later and for earlier releases.
 
 [Jython Scripting Guide](Jython-Scripting-Guide) — setting up the environment and worked examples for the operations above, on Windows, Linux and macOS.
 
